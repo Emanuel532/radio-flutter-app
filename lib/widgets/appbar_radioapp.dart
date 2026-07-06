@@ -4,7 +4,7 @@ import 'package:provider/provider.dart';
 import '../providers/ui_data.dart';
 import '../screens/search_screen.dart';
 
-class AppBarRadioApp extends StatefulWidget with PreferredSizeWidget {
+class AppBarRadioApp extends StatefulWidget implements PreferredSizeWidget {
   final Widget searchBarWidget;
   final bool isSearchBar;
 

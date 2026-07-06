@@ -75,9 +75,6 @@ class _HomePageState extends State<HomePage> {
 
   Future<void> _updateConnectionStatus(ConnectivityResult result) async {
     if (result == ConnectivityResult.none) {
-      // ce facem cand n avem net;
-      //print(' nu i net');
-
       Provider.of<RPlayer>(context, listen: false).schimbariNet(false);
     } else {
       Provider.of<RPlayer>(context, listen: false).schimbariNet(true);

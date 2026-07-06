@@ -18,7 +18,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 version: 1.0.0+1
 
 environment:
-  sdk: ">=2.17.6 <3.0.0"
+  sdk: ">=2.17.6 <4.0.0"
 
 # Dependencies specify other packages that your package needs in order to work.
 # To automatically upgrade your package dependencies to the latest versions
@@ -31,14 +31,10 @@ dependencies:
     sdk: flutter
 
   cupertino_icons: ^1.0.2
-  radio_player: 
-    path: 'C:/src/flutter/.pub-cache/hosted/pub.dartlang.org/radio_player-1.1.0'
-  #radio_player:
-  #  git:
-  #    url: git://github.com/Emanuel532/radio_player.git
+  radio_player: ^1.1.0
   provider: ^6.0.0
-  path_provider: ^2.0.11
-  connectivity_plus: ^2.3.6+1
+  path_provider: ^2.1.0
+  connectivity_plus: ^4.0.0
 
 
 

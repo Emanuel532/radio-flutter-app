@@ -96,7 +96,7 @@ class TimerDialogMenu extends StatelessWidget {
                 child: Text('2 ore'),
               ),
               ElevatedButton(
-                style: ElevatedButton.styleFrom(primary: Colors.red),
+                style: ElevatedButton.styleFrom(backgroundColor: Colors.red),
                 onPressed: () {
                   Provider.of<RPlayer>(context, listen: false)
                       .cancelStopRadioAfter();
