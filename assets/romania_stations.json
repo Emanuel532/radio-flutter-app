@@ -1,0 +1,908 @@
+[
+  {
+    "title": "West City Radio",
+    "url": "http://live.westcityradio.ro:8000/mp3",
+    "imageUrl": "http://www.westcityradio.ro/favicon.ico",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Romania Actualități",
+    "url": "http://89.238.227.6:8006/;",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Dance FM 89.5 Bucharest",
+    "url": "http://edge126.rdsnet.ro:84/profm/dancefm.mp3",
+    "imageUrl": "http://www.profm.ro/static/theme-repo/apple-touch-icon.png?cache=rel-20220913-06-3",
+    "isFavorite": false
+  },
+  {
+    "title": "Deep House Radio - Bucharest Romania",
+    "url": "http://live.dancemusic.ro:7000/listen.pls?sid=1",
+    "imageUrl": "http://www.dancemusic.ro/dancemusic-favicon.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Europa FM",
+    "url": "http://astreaming.europafm.ro:8000/europafm_aacp48k",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Logo_Europa_FM_2021.png",
+    "isFavorite": false
+  },
+  {
+    "title": "DIGI FM",
+    "url": "http://edge76.rdsnet.ro:84/digifm/digifm.mp3",
+    "imageUrl": "http://www.digi-fm.ro/static/theme-repo/apple-touch-icon.png?v=2.0&cache=rls-2021111100-v9",
+    "isFavorite": false
+  },
+  {
+    "title": "Kiss Fm Ro",
+    "url": "https://www.kissfm.ro/listen.pls",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Play 90's",
+    "url": "http://live.playradio.org:9090/90HD",
+    "imageUrl": "https://is3-ssl.mzstatic.com/image/thumb/Music/v4/b7/89/4a/b7894a1a-07c8-d9ae-fc50-5fcc33c59173/source/280x280.jpg",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Manele FM",
+    "url": "http://a.fmradiomanele.ro:8054/;",
+    "imageUrl": "https://fmradiomanele.ro/favicon.ico",
+    "isFavorite": false
+  },
+  {
+    "title": "Pro FM",
+    "url": "http://edge126.rdsnet.ro:84/profm/profm.mp3",
+    "imageUrl": "http://www.profm.ro/static/theme-repo/apple-touch-icon.png?v=2.0&cache=rel-20240507-11-22",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Guerrilla",
+    "url": "http://live.guerrillaradio.ro:8010/guerrilla.aac",
+    "imageUrl": "http://guerrillaradio.ro/images/logo.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Cafe Romania",
+    "url": "http://live.radiocafe.ro:8048/live.aac",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Zu",
+    "url": "http://zuicast.digitalag.ro:9420/zu",
+    "imageUrl": "https://radiozu.ro/favicon-96x96.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Lautaru Populara",
+    "url": "http://live.radiolautaru.ro:9000/;stream.nsv",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Virgin Radio Romania",
+    "url": "http://virginradio.ro/VirginRadioRomania-live.m3u",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "GoldFM",
+    "url": "http://80.86.106.110:8002/",
+    "imageUrl": "http://www.radiogoldfm.ro/favicon.ico",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio România Cultural",
+    "url": "http://stream2.srr.ro:8012/",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Romantic FM",
+    "url": "http://zuicast.digitalag.ro:9420/romanticfm",
+    "imageUrl": "https://romanticfm.ro/img/favicon.png",
+    "isFavorite": false
+  },
+  {
+    "title": "eteatru",
+    "url": "http://stream2.srr.ro:8078/eteatru.mp3",
+    "imageUrl": "http://www.eteatru.ro/images/eteatru-logo.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Tequila Dance Romania",
+    "url": "http://dance.radiotequila.ro:7000/;stream.nsv",
+    "imageUrl": "https://cdn.onlineradiobox.com/img/l/0/87390.v8.png",
+    "isFavorite": false
+  },
+  {
+    "title": "RFI Romania",
+    "url": "http://asculta.rfi.ro:9128/live.aac",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Antena satelor",
+    "url": "http://89.238.227.6:8042/",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Europa FM Romania",
+    "url": "https://astreaming.edi.ro:8443/EuropaFM_aac",
+    "imageUrl": "http://www.europafm.ro/favicon.ico",
+    "isFavorite": false
+  },
+  {
+    "title": "Smart FM",
+    "url": "http://live.smartradio.ro:9128/live",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Gherla FM",
+    "url": "http://89.39.189.52:8000/;",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Chill FM Romania",
+    "url": "http://edge126.rdsnet.ro:84/profm/chillfm.mp3",
+    "imageUrl": "https://www.chillfm.ro/favicon.ico",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Trinitas",
+    "url": "http://81.196.25.70:8000/",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio 1 Manele",
+    "url": "http://radio1manele.no-ip.org:8000/;",
+    "imageUrl": "https://cdn.onlineradiobox.com/img/l/5/65075.v6.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Manele Premium",
+    "url": "http://88.198.70.25:8894/;",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Pro Manele",
+    "url": "http://radiopromanele.zapto.org:8000/;",
+    "imageUrl": "http://www.radiopromanele.com/assets/images/logo.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio România Muzical",
+    "url": "http://stream2.srr.ro:8026/",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Timișoara",
+    "url": "http://89.238.227.6:8354/",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "One FM Dance",
+    "url": "https://live.onefm.ro/onefm.aacp",
+    "imageUrl": "https://www.onefm.ro/img/onefm-logo.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Realitatea FM",
+    "url": "https://shout.realitatea.net:8001/rfmweb",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Digi24FM",
+    "url": "https://edge76.rcs-rds.ro/digifm/digi24fm.mp3",
+    "imageUrl": "https://www.digi24.ro/static/theme-repo/apple-touch-icon.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Focus FM",
+    "url": "http://live.focusfm.ro:8000/focusfmhigh.ogg.m3u",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Gold FM",
+    "url": "http://80.86.106.110:8002/listen.pls",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "FM Radio Manele",
+    "url": "http://a.fmradiomanele.ro:8054/stream",
+    "imageUrl": "https://fmradiomanele.ro/favicon.ico",
+    "isFavorite": false
+  },
+  {
+    "title": "Rock Fm Hard Rock",
+    "url": "https://live.rockfm.ro/hard.rock",
+    "imageUrl": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1606737505/brand_manager/stations/qyxv7nnrvwnnokjxrxgi.jpg",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio România Iași",
+    "url": "http://89.238.227.6:8202/listen.pls",
+    "imageUrl": "http://radioiasi.ro/favicon.ico",
+    "isFavorite": false
+  },
+  {
+    "title": "EuropaFM",
+    "url": "http://astreaming.edi.ro:8000/EuropaFM_aac",
+    "imageUrl": "https://www.europafm.ro/icons/favicon-16x16.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Bucuresti FM",
+    "url": "http://89.238.227.6:8032/;stream/1",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "RADIO Petrecere",
+    "url": "https://ssl.servereradio.ro/8123/stream",
+    "imageUrl": "https://fmradiomanele.ro/favicon.ico",
+    "isFavorite": false
+  },
+  {
+    "title": "Doina",
+    "url": "http://89.43.138.116:8000/radiodoina.mp3",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Super FM",
+    "url": "https://live.superfm.ro/stream.mp3",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "DeeaRadio",
+    "url": "http://live.radiodeea.ro:8090/listen.pls",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "DJ Radio Romania",
+    "url": "https://stream.djradio.ro/radio/8000/stream.mp3",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Vocea Evangheliei RVE Sibiu",
+    "url": "https://c13.radioboss.fm:18286/stream",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "RADAIO ROMANCE21.ROMANIA",
+    "url": "https://stream.rcast.net/200392",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Dance FM",
+    "url": "https://edge126.rcs-rds.ro/profm/dancefm.mp3",
+    "imageUrl": "https://www.dancefm.ro/static/theme-repo/apple-touch-icon.png?cache=rel-20221003-07-3",
+    "isFavorite": false
+  },
+  {
+    "title": "Magic Party Mix",
+    "url": "https://live.magicfm.ro/magic.party.mix",
+    "imageUrl": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1606492636/brand_manager/stations/agepcxvlmp6fbmslx6tt.jpg",
+    "isFavorite": false
+  },
+  {
+    "title": "Dark Edge Radio",
+    "url": "http://stream.darkedge.ro:8000/",
+    "imageUrl": "http://darkedge.ro/favicon-32x32.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Rock Fm Ballads",
+    "url": "https://live.rockfm.ro/ballads.rock",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Tequila Manele",
+    "url": "http://live.radiotequila.ro:7000/;",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio România Actualități",
+    "url": "https://stream4.srr.ro:8443/romania-actualitati",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Play Radio 91.6",
+    "url": "http://live.playradio.org:9090/FMHD",
+    "imageUrl": "https://www.playradio.ro/wp-content/uploads/2023/02/Logo-PNG.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Romania International",
+    "url": "http://stream2.srr.ro:8052/;",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Oldies Romania",
+    "url": "http://listen.radiooldies.ro:9200/;",
+    "imageUrl": "https://www.radiooldies.ro/wp-content/uploads/2018/02/radiooldies-logo.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Play Radio Cafe",
+    "url": "http://live.playradio.org:9090/CafeHD",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Doxologia",
+    "url": "https://doxologia.ro/radio/radio_doxologia.pls",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "MusicFM",
+    "url": "http://edge126.rdsnet.ro:84/profm/music-fm.mp3",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "RockFM",
+    "url": "https://live.rockfm.ro/rockfm.aacp",
+    "imageUrl": "https://www.rockfm.ro/apple-touch-icon.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Romantic",
+    "url": "http://stream.zeno.fm/72k4a597rs8uv",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Atmospheric dnb s0urce",
+    "url": "https://brokenbeats.net/stream/aac",
+    "imageUrl": "https://brokenbeats.net/favicon.ico",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio DEEA",
+    "url": "http://radiocdn.nxthost.com/radio-deea",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Super Manele",
+    "url": "http://manele.capitalfm.ro:8020/listen.pls",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Vacanța Nostalgia",
+    "url": "https://stream4.srr.ro:8443/nostalgia_rv",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Impuls Romania",
+    "url": "https://live.radio-impuls.ro/stream",
+    "imageUrl": "https://w7.pngwing.com/pngs/843/39/png-transparent-cluj-napoca-radio-impuls-paprika-radio-fm-broadcasting-radio-electronics-text-logo.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Nationa FM",
+    "url": "http://www.nationalfm.ro/assets/national-fm.pls",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Magic FM Romania",
+    "url": "https://live.magicfm.ro/magicfm.aacp",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Guerilla",
+    "url": "http://live.guerrillaradio.ro:8010/guerrilla.aac",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio 7 Bucuresti Romania",
+    "url": "http://80.86.106.32:8000/radio7.mp3",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Kiss Fm",
+    "url": "https://live.kissfm.ro/kissfm.aacp",
+    "imageUrl": "https://www.kissfm.ro/apple-touch-icon.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Rádió KoKo",
+    "url": "https://az10.yesstreaming.net:8210/radiokoko.mp3",
+    "imageUrl": "https://radiokokoms.ro/images/radiokoko-logo.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio MANELE",
+    "url": "https://play.wrhradios.com/8044/stream",
+    "imageUrl": "https://myradioonline.ro/public/uploads/radio_img/radio-manele/play_250_250.jpg",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Flo Manele",
+    "url": "https://live.radioflomanele.ro/8084/stream",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "RADIO MANELE PETRECERE",
+    "url": "https://ssl.servereradio.ro/8123/stream",
+    "imageUrl": "https://fmradiomanele.ro/favicon.ico",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Manele Romania",
+    "url": "http://petrecere.fmradiomanele.ro:8123/;stream.nsv",
+    "imageUrl": "https://cdn.onlineradiobox.com/img/l/8/64518.v16.png",
+    "isFavorite": false
+  },
+  {
+    "title": "România Oltenia-Craiova",
+    "url": "http://stream2.srr.ro:8370/;stream.mp3",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Magic Fm",
+    "url": "https://live.magicfm.ro/magicfm.aacp",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Național FM",
+    "url": "http://live2.nationalfm.ro:8001/;",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "CFM Radio",
+    "url": "http://stream2.radiocfm.ro:9090/CFM",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "ProB Radio",
+    "url": "http://live.radioprob.ro:8888/stream",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Play Radio",
+    "url": "https://live.playradio.org:8443/90HD",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Jurnal FM",
+    "url": "https://ssl.radios.show:7009/stream",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "itsy bitsy",
+    "url": "http://live.itsybitsy.ro:8000/itsybitsy",
+    "imageUrl": "http://itsybitsy.ro/favicon.ico",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Romania Constanta",
+    "url": "http://89.238.227.6:8332/listen.pls?sid=1",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio România Cluj",
+    "url": "http://89.238.227.6:8384/",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "EBS | Movie Soundtracks",
+    "url": "https://azura.ebsmedia.ro/listen/movies/movies128.mp3",
+    "imageUrl": "https://ebsradio.ro/stream/img/stream-movies-soundtrack.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Etno Mania",
+    "url": "https://radio.sonicpanel.ro:9300/",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Vacanta",
+    "url": "http://89.238.227.6:8330/listen.pls",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Romania Targu Mures",
+    "url": "http://streaming.radiomures.ro:8302/listen.pls;/stream",
+    "imageUrl": "http://www.romaniaregional.ro/wp-content/uploads/2014/04/logo-romania-regional.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio România Brașov",
+    "url": "http://stream2.srr.ro:8210/;",
+    "imageUrl": "https://www.radiobrasovfm.ro/templates/favicon/apple-touch-icon.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Taraf MANELE",
+    "url": "http://asculta.radiotaraf.ro:7100/;",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio DOR Romania",
+    "url": "https://live7digi.antenaplay.ro/radiodor/radiodor-48000.m3u8",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Paprika Rádió",
+    "url": "http://stream1.paprikaradio.ro:8000/;stream",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Vacanța - Gold",
+    "url": "https://stream4.srr.ro:8443/gold_rv",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Capital FM - Manele",
+    "url": "http://manele.capitalfm.ro:8020/;",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Smart Radio",
+    "url": "https://live.smartradio.ro:8443/live",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Deep",
+    "url": "http://live.radiodeep.ro:7500/;",
+    "imageUrl": "https://www.radiodeep.ro/wp-content/uploads/2015/08/logoRed.png",
+    "isFavorite": false
+  },
+  {
+    "title": "RADIO MIRAJUL MUZICII",
+    "url": "http://live.radiomiraj.ro:9952/stream",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Energy Cugir",
+    "url": "https://sonicssl.namehost.ro/8790/stream/;",
+    "imageUrl": "https://blogunik.buzz/img/icon-unik02.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Magic Gold Hits",
+    "url": "https://live.magicfm.ro/magic.gold.hits",
+    "imageUrl": "https://media.bauerradio.com/image/upload/c_crop,g_custom/v1606494213/brand_manager/stations/x6xeyevggfagng9eahwl.jpg",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Tequila Manele Romania",
+    "url": "https://petrecere.radiotequila.ro/7000/stream",
+    "imageUrl": "https://www.radiotequila.ro/wp-content/uploads/2023/11/logo.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Marosvásárhelyi Rádió",
+    "url": "http://streaming.radiomures.ro:8312/;stream.nsv&type=mp3",
+    "imageUrl": "http://marosvasarhelyiradio.ro/favicon.ico",
+    "isFavorite": false
+  },
+  {
+    "title": "Free FM Bucarest",
+    "url": "https://rocafmadrid.radioca.st/",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Rádió Gaga",
+    "url": "http://rc.radiogaga.ro:8000/live",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Transilvania - Cluj",
+    "url": "https://stream2.radiotransilvania.ro/Cluj",
+    "imageUrl": "https://myradioonline.ro/public/uploads/radio_img/radio-transilvania/play_250_250.jpg",
+    "isFavorite": false
+  },
+  {
+    "title": "Vibe FM Romania",
+    "url": "https://radiotrucker.com/en/play/vibe-fm-romania",
+    "imageUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847c688eefabb0fda4219fd9d4",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Tequila Petrecere",
+    "url": "http://petrecere.radiotequila.ro:7000/;",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Disco Mix",
+    "url": "https://play.discomix.ro/8002/stream",
+    "imageUrl": "https://scontent.fsbz4-1.fna.fbcdn.net/v/t39.30808-6/335841304_737873554406490_4291068825206123225_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=Rzwicn1igMAQ7kNvgHp9yeH&_nc_zt=23&_nc_ht=scontent.fsbz4-1.fna&_nc_gid=ASHALMr8ce0swTJpiBYArx9&oh=00_AYBX8OTWi0wbmHhUnFC2SPQI0JiLSzwkiKZ3ia4lBvzHqA&oe=673FD069",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Doza Manele",
+    "url": "https://manele.radiodoza.eu:8100/listen.pls",
+    "imageUrl": "https://www.radioexpert.net/radio-logo/romania/radio-doza-manele-245-bucure%C8%99ti-romania-320.jpg",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Tequila Oldies",
+    "url": "https://stream.zeno.fm/5a1utt11fkhvv",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Petrecăretzu",
+    "url": "http://live.radiopetrecaretzu.ro:8383/;",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Tequila Hip-Hop",
+    "url": "http://necenzurat.radiotequila.ro:7000/;",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio România Târgu Mureș - Marosvásárhelyi Rádió Románia",
+    "url": "http://streaming.radiomures.ro:8312/listen.pls?sid=1",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Antena Braşovului",
+    "url": "http://streaming.radiomures.ro:8302/listen.pls",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Rock Fm Blues",
+    "url": "https://live.rockfm.ro/blues",
+    "imageUrl": "https://www.rockfm.ro/apple-touch-icon.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Space Fm Dance",
+    "url": "https://spacefm.live/radio/8000/spacefm128",
+    "imageUrl": "https://spacefm.ro/wp-content/uploads/2022/04/Logo-alb.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Sky FM",
+    "url": "http://89.43.138.116:8000/radiosky.mp3",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "RADIO MARIA ROMANIA",
+    "url": "http://dreamsiteradiocp2.com:8002/stream",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "City Rádió",
+    "url": "http://live.city-radio.ro:8800/;",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Retró Rádió Csíkszereda",
+    "url": "http://online.radioretro.ro:8002/RetroRadio.mp3",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Lăutaru",
+    "url": "http://live.radiolautaru.ro:9000/;",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio liberty slagare",
+    "url": "http://slagare.radioliberty.ro:1989/",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Aripi Spre Cer",
+    "url": "https://mobile.stream.aripisprecer.ro/radio.mp3",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio RFM",
+    "url": "https://shout.realitatea.net:8001/mixt",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Black Rhino Radio",
+    "url": "https://blackrhinoradio.out.airtime.pro/blackrhinoradio_a",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "gofm.ro",
+    "url": "http://live.gofm.ro:9128/",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Nebunya",
+    "url": "http://asculta.radionebunya.ro:7575/",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Liberty Multiplayer Phonk remix",
+    "url": "https://hs1.radiolibertymp.ro/listen/lmpphonk/stream.mp3",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "radio SOMEȘ",
+    "url": "http://radio.mediacp.eu/stream/radiosomes",
+    "imageUrl": "https://radiosomes.ro/favicon.ico",
+    "isFavorite": false
+  },
+  {
+    "title": "Medias fm",
+    "url": "http://mediasfm.eushells.ro:8082/;stream.nsv",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Party București",
+    "url": "http://asculta.radiopartybucuresti.ro:8050/;",
+    "imageUrl": "http://radiopartybucuresti.ro/wp-content/uploads/2019/04/logoborder.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Play Urban",
+    "url": "http://live.playradio.org:9090/UrbanHD",
+    "imageUrl": "https://cdn.onlineradiobox.com/img/l/3/103533.v6.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Etno Vest Timisoara",
+    "url": "http://ssl.radios.show:8020/;",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Hot Style",
+    "url": "http://mp3.radiohot.ro:8000/stream",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Resita",
+    "url": "http://89.238.227.6:8344/listen.pls",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Prahova",
+    "url": "https://streamx.rph.ro:8100/relay;",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Kolozsvári Rádió",
+    "url": "http://89.238.227.6:8386/listen.pls",
+    "imageUrl": "http://kolozsvariradio.ro/favicon.ico",
+    "isFavorite": false
+  },
+  {
+    "title": "Tequila România -Radio Manele",
+    "url": "http://asculta.radiotequila.ro:7000/",
+    "imageUrl": "https://play-lh.googleusercontent.com/rW1UDPKMMmZBFU4Hp2MCRmsfkTqcsD3kGZoy87LI_MFYsvM22lsGEyeNMHApTA7iQKY",
+    "isFavorite": false
+  },
+  {
+    "title": "Plusz FM - Nagyvarad",
+    "url": "https://stream2.radiotransilvania.ro/Nagyvarad",
+    "imageUrl": "https://pluszfm.ro/images/plusz/touch-icon.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Nova22",
+    "url": "http://s2.myradiostream.com:4520/listen.m4a",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Super Manele",
+    "url": "https://stream.zeno.fm/w8461rwck5zuv",
+    "imageUrl": "https://zeno.fm/_ipx/_/https://images.zeno.fm/cfKVjEjbHnRLCVtXf6rex3gJ_b_eSddr8qU7S4AtXhA/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ1EwN19XaXdvTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ1EwOEthLVFvTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTcwOTU4OTAwMA.webp",
+    "isFavorite": false
+  },
+  {
+    "title": "Mária Rádió Erdély",
+    "url": "http://stream.mariaradio.ro:8000/MRE.m3u",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Hard Rock by Rock FM",
+    "url": "https://live.rockfm.ro/hard.rock",
+    "imageUrl": "https://www.soundis.ro/apple-touch-icon.png",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Cartier Romania",
+    "url": "https://live.radiocartier.eu:8048/stream",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio Folclor",
+    "url": "https://ssl.omegahost.ro/8092/stream",
+    "imageUrl": "https://cdn-radiotime-logos.tunein.com/s152191g.png",
+    "isFavorite": false
+  },
+  {
+    "title": "FunFM",
+    "url": "http://online.funfm.ro:8000/funfm.mp3",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "Radio HIT Iasi",
+    "url": "http://live02.radiohit.ro:8000/hit.mp3",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "title": "ROMÂNIA  Antena Satelor",
+    "url": "https://stream4.srr.ro:8443/antena-satelor",
+    "imageUrl": "https://www.antenasatelor.ro/templates/default/images/custom/logo-main.svg",
+    "isFavorite": false
+  }
+]

@@ -3,6 +3,7 @@ import '../widgets/custom_search_bar.dart';
 import 'package:provider/provider.dart';
 import '../providers/ui_data.dart';
 import '../screens/search_screen.dart';
+import '../providers/radio_stations_data.dart';
 
 class AppBarRadioApp extends StatefulWidget implements PreferredSizeWidget {
   final Widget searchBarWidget;
@@ -35,6 +36,28 @@ class _AppBarRadioAppState extends State<AppBarRadioApp> {
     return AppBar(
       title: widget.searchBarWidget,
       actions: [
+        PopupMenuButton<String>(
+          icon: const Icon(Icons.sort),
+          tooltip: 'Sort stations',
+          onSelected: (String value) {
+            Provider.of<RStations>(context, listen: false).setSortOption(value);
+          },
+          itemBuilder: (BuildContext context) {
+            final currentSort = Provider.of<RStations>(context, listen: false).currentSort;
+            return <PopupMenuEntry<String>>[
+              CheckedPopupMenuItem<String>(
+                value: 'popularity',
+                checked: currentSort == 'popularity',
+                child: const Text('Popularity'),
+              ),
+              CheckedPopupMenuItem<String>(
+                value: 'alphabetical',
+                checked: currentSort == 'alphabetical',
+                child: const Text('Alphabetical'),
+              ),
+            ];
+          },
+        ),
         !widget.isSearchBar
             ? IconButton(
                 onPressed: () {

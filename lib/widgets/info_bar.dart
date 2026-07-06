@@ -21,9 +21,14 @@ class _NowPlayingSheetContentState extends State<NowPlayingSheetContent> {
   double currentVolume = 0.5;
   late StreamSubscription<double> _volumeSubscription;
 
+  void _onRadioPlayerChanged() {
+    if (mounted) setState(() {});
+  }
+
   @override
   void initState() {
     super.initState();
+    widget.radioPlayer.addListener(_onRadioPlayerChanged);
     PerfectVolumeControl.hideUI = false; // Optional: hide system UI
     Future.delayed(Duration.zero, () async {
       currentVolume = await PerfectVolumeControl.getVolume();
@@ -36,6 +41,7 @@ class _NowPlayingSheetContentState extends State<NowPlayingSheetContent> {
 
   @override
   void dispose() {
+    widget.radioPlayer.removeListener(_onRadioPlayerChanged);
     _volumeSubscription.cancel();
     super.dispose();
   }
@@ -62,14 +68,25 @@ class _NowPlayingSheetContentState extends State<NowPlayingSheetContent> {
           const SizedBox(height: 50),
           ClipRRect(
             borderRadius: BorderRadius.circular(24),
-            child: Image.network(
-              widget.radioPlayer.nowPlayingRadioImage,
-              height: 280,
-              width: 280,
-              fit: BoxFit.cover,
-              errorBuilder: (context, error, stackTrace) =>
-                  Container(height: 280, width: 280, color: Colors.grey),
-            ),
+            child: widget.radioPlayer.nowPlayingRadioImage.isEmpty
+                ? Container(
+                    height: 280,
+                    width: 280,
+                    color: Theme.of(context).colorScheme.primaryContainer,
+                    child: Icon(Icons.radio, size: 120, color: Theme.of(context).colorScheme.primary),
+                  )
+                : Image.network(
+                    widget.radioPlayer.nowPlayingRadioImage,
+                    height: 280,
+                    width: 280,
+                    fit: BoxFit.cover,
+                    errorBuilder: (context, error, stackTrace) => Container(
+                      height: 280,
+                      width: 280,
+                      color: Theme.of(context).colorScheme.primaryContainer,
+                      child: Icon(Icons.radio, size: 120, color: Theme.of(context).colorScheme.primary),
+                    ),
+                  ),
           ),
           const SizedBox(height: 30),
           Padding(
@@ -214,6 +231,12 @@ class InfoBar extends StatelessWidget {
                           height: 60,
                           width: 60,
                           fit: BoxFit.cover,
+                          errorBuilder: (context, error, stackTrace) => Container(
+                            height: 60,
+                            width: 60,
+                            color: Theme.of(context).colorScheme.primaryContainer,
+                            child: Icon(Icons.radio, size: 30, color: Theme.of(context).colorScheme.onPrimaryContainer),
+                          ),
                         ),
                       ),
                       const SizedBox(width: 16),

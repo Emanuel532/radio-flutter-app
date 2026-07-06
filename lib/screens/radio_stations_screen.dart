@@ -23,7 +23,7 @@ class _RadioStationsScreenState extends State<RadioStationsScreen> {
   // RadioPlayer radioPlayer = RadioPlayer()
   @override
   void initState() {
-    Provider.of<RStations>(context, listen: false).readUserData();
+    Provider.of<RStations>(context, listen: false).loadDefaultStations();
     super.initState();
   }
 

@@ -105,6 +105,9 @@ class RPlayer with ChangeNotifier {
       required String url,
       required String imageUrl,
       required int stationId}) {
+    if (nowPlayingRadioTitle == title) {
+      return;
+    }
     _radioPlayer.stop();
     isNewStationLoading = true;
     currentMetadata = ''; // Reset metadata

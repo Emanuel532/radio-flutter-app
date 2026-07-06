@@ -53,11 +53,28 @@ class RadioStationBox extends StatelessWidget {
           },
           child: ListTile(
             contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-            leading: CircleAvatar(
-              radius: 28,
-              backgroundImage: NetworkImage(imageUrl),
-              backgroundColor: Colors.transparent,
-            ),
+            leading: ClipRRect(
+            borderRadius: BorderRadius.circular(28),
+            child: imageUrl.isEmpty
+                ? Container(
+                    width: 56,
+                    height: 56,
+                    color: Theme.of(context).colorScheme.primaryContainer,
+                    child: Icon(Icons.radio, color: Theme.of(context).colorScheme.primary),
+                  )
+                : Image.network(
+                    imageUrl,
+                    width: 56,
+                    height: 56,
+                    fit: BoxFit.cover,
+                    errorBuilder: (context, error, stackTrace) => Container(
+                      width: 56,
+                      height: 56,
+                      color: Theme.of(context).colorScheme.primaryContainer,
+                      child: Icon(Icons.radio, color: Theme.of(context).colorScheme.primary),
+                    ),
+                  ),
+          ),
             title: Text(
               title,
               style: TextStyle(
