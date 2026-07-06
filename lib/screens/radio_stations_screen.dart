@@ -29,13 +29,8 @@ class _RadioStationsScreenState extends State<RadioStationsScreen> {
 
   @override
   Widget build(BuildContext context) {
-    Provider.of<UIData>(context, listen: false)
-        .setKeyboardHeight(MediaQuery.of(context).viewInsets.bottom);
     var radioPlayer = Provider.of<RPlayer>(context);
     List<RadioStation> listaRadio = Provider.of<RStations>(context).getList;
-    Size screenSize = MediaQuery.of(context).size;
-    double keyboardheight = Provider.of<UIData>(context).getKeyboardHeight;
-
     String t = Provider.of<RStations>(context).valoareCautare;
 
     return Scaffold(
@@ -44,13 +39,9 @@ class _RadioStationsScreenState extends State<RadioStationsScreen> {
       body: Provider.of<RPlayer>(context).avemNet
           ? Column(
               children: [
-                Container(
-                  height: (screenSize.height -
-                          AppBar().preferredSize.height -
-                          keyboardheight -
-                          MediaQuery.of(context).viewPadding.top) *
-                      0.87,
+                Expanded(
                   child: ListView.builder(
+                      padding: const EdgeInsets.symmetric(vertical: 8),
                       itemCount: listaRadio.length,
                       itemBuilder: ((context, index) {
                         return RadioStationBox(
@@ -64,10 +55,7 @@ class _RadioStationsScreenState extends State<RadioStationsScreen> {
                         );
                       })),
                 ),
-                InfoBar((screenSize.height -
-                        AppBar().preferredSize.height -
-                        MediaQuery.of(context).viewPadding.top) *
-                    0.13),
+                InfoBar(90),
               ],
             )
           : NoNetworkConnectionWidget(),

@@ -55,11 +55,11 @@ Manages the list of radio stations, favorites logic, and search state.
 - **`SettingsScreen`**: Currently a placeholder screen with a basic `AppBarRadioApp` and a centered text widget.
 
 ### 5. Key Widgets (`lib/widgets/`)
-- **`RadioStationBox`**: The individual card UI for a radio station in the lists. It handles taps to change the station via `RPlayer` and provides a heart icon (using `Heart` widget) to toggle favorite status and save it locally. Highlights itself if it matches the currently playing station.
-- **`InfoBar`**: The persistent bottom player bar. It subscribes to `RPlayer`. If a station is loading, it shows a `CircularProgressIndicator`. Once playing, it displays the station's image, title, and a Play/Pause button. If no station is selected, it prompts the user to select one.
+- **`RadioStationBox`**: The individual card UI for a radio station. Redesigned using a modern Material 3 `ListTile` wrapped in a rounded `Material` container. It handles taps to change the station and toggles favorite status. Highlights itself nicely if it matches the currently playing station.
+- **`InfoBar`**: The persistent bottom player bar. Redesigned with a modern Material 3 `primaryContainer` color, rounded top corners, and a subtle shadow. Displays a `CircularProgressIndicator` while loading, and the station's image/title/controls otherwise. The anti-pattern of attaching a stream listener inside the `build()` method was removed; `RPlayer` now listens to the `stateStream` globally.
 - **`RadioDrawer`**: A side navigation menu. Allows the user to switch between "Posturi" (All Stations), "Favorite", access the "Temporizator" (Timer), and "Setari" (Settings).
-- **`TimerDialogMenu`**: An `AlertDialog` triggered from the Drawer. Provides options to close the app automatically after predefined intervals (1m, 5m, 15m, 30m, 1h, 2h) using `RPlayer.stopRadioAfter()`.
-- **`AppBarRadioApp`**: A custom `AppBar` that includes a search icon. Tapping the search icon navigates to the `SearchScreen`.
+- **`TimerDialogMenu`**: An `AlertDialog` triggered from the Drawer. Provides options to close the app automatically after predefined intervals.
+- **`AppBarRadioApp`**: A custom `AppBar` that includes a search icon.
 - **`NoNetworkConnectionWidget`**: A fallback widget displayed in the main body when `RPlayer.avemNet` is false.
 
 ## Summary of App Flow

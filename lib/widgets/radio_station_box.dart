@@ -32,69 +32,46 @@ class RadioStationBox extends StatelessWidget {
 
     List<RadioStation> lista = radioStationsDataList.getList;
     RPlayer rplayer = Provider.of<RPlayer>(context);
-    return Ink(
-      color: isPlaying
-          ? (rplayer.isRadioPlaying
-              ? Theme.of(context).primaryColor
-              : Colors.white)
-          : Colors.white,
-      child: InkWell(
-        splashColor: Colors.transparent,
-        onDoubleTap: () {
-          // const snackBar = SnackBar(
-          //     content: Text(
-          //   '...',
-          //   textAlign: TextAlign.center,
-          // ));
-          // ScaffoldMessenger.of(context).showSnackBar(snackBar);
-        },
-        onTap: (() {
-          HapticFeedback.vibrate();
-
-          //radioStationsDataList.writeCounter(51);
-          //radioStationsDataList.readCounter().then((value) => print(value));
-
-          rplayer.changeStation(
-              title: title, url: url, imageUrl: imageUrl, stationId: id);
-          if (isSearchScreen) {
-            radioStationsDataList.setareValoareCautare('');
-            Navigator.pop(context);
-          }
-        }),
-        child: Card(
-          elevation: 6,
-          child:
-              Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [
-            Row(children: [
-              SizedBox(
-                width: 5,
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+      child: Material(
+        color: isPlaying
+            ? Theme.of(context).colorScheme.primaryContainer
+            : Theme.of(context).cardColor,
+        borderRadius: BorderRadius.circular(16),
+        elevation: isPlaying ? 4 : 1,
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          onTap: () {
+            HapticFeedback.vibrate();
+            rplayer.changeStation(
+                title: title, url: url, imageUrl: imageUrl, stationId: id);
+            if (isSearchScreen) {
+              radioStationsDataList.setareValoareCautare('');
+              Navigator.pop(context);
+            }
+          },
+          child: ListTile(
+            contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+            leading: CircleAvatar(
+              radius: 28,
+              backgroundImage: NetworkImage(imageUrl),
+              backgroundColor: Colors.transparent,
+            ),
+            title: Text(
+              title,
+              style: TextStyle(
+                fontWeight: isPlaying ? FontWeight.bold : FontWeight.normal,
+                color: isPlaying
+                    ? Theme.of(context).colorScheme.onPrimaryContainer
+                    : Theme.of(context).colorScheme.onSurface,
               ),
-              CircleAvatar(
-                backgroundImage: NetworkImage(imageUrl),
-              ),
-              SizedBox(
-                width: 20,
-              ),
-              Text(
-                title,
-              ),
-            ]),
-            Heart(isFavorite, () {
+            ),
+            trailing: Heart(isFavorite, () {
               radioStationsDataList.changeFavoriteStatus(title);
               radioStationsDataList.savesDataLocally();
             }),
-            /*IconButton(
-                onPressed: () {
-                  radioStationsDataList.changeFavoriteStatus(title);
-                  radioStationsDataList.savesDataLocally();
-                },
-                icon: isFavorite
-                    ? Icon(Icons.favorite,
-                        color: Theme.of(context).colorScheme.error)
-                    : Icon(
-                        Icons.favorite_border,
-                      )), */
-          ]),
+          ),
         ),
       ),
     );

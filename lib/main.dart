@@ -83,7 +83,6 @@ class _HomePageState extends State<HomePage> {
 
   @override
   Widget build(BuildContext context) {
-    final ThemeData theme = ThemeData();
     return MaterialApp(
         title: 'Radio App',
         home: RadioStationsScreen(),
@@ -94,14 +93,17 @@ class _HomePageState extends State<HomePage> {
           SearchScreen.routeName: (ctx) => SearchScreen(),
           SettingsScreen.routeName: (ctx) => SettingsScreen(),
         },
-        theme: theme.copyWith(
-          colorScheme: theme.colorScheme.copyWith(
-            primary: Color.fromRGBO(118, 137, 222, 1),
-            secondary: Color.fromRGBO(169, 220, 227, 1),
+        theme: ThemeData(
+          useMaterial3: true,
+          colorScheme: ColorScheme.fromSeed(
+            seedColor: const Color.fromRGBO(118, 137, 222, 1),
+            primary: const Color.fromRGBO(118, 137, 222, 1),
+            secondary: const Color.fromRGBO(169, 220, 227, 1),
           ),
-          //textTheme: theme.textTheme.copyWith(
-          //    titleMedium: theme.textTheme.titleMedium
-          //        .copyWith(fontWeight: FontWeight.bold)),
+          appBarTheme: const AppBarTheme(
+            centerTitle: true,
+            elevation: 0,
+          ),
         ));
   }
 }

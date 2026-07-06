@@ -13,6 +13,21 @@ class RPlayer with ChangeNotifier {
   bool isRadioPlaying = false;
   bool isNewStationLoading = false;
   bool avemNet = true;
+  String currentMetadata = '';
+
+  RPlayer() {
+    _radioPlayer.stateStream.listen((value) {
+      isRadioPlaying = value;
+      notifyListeners();
+    });
+
+    _radioPlayer.metadataStream.listen((metadata) {
+      if (metadata != null && metadata.isNotEmpty) {
+        currentMetadata = metadata.join(' - ');
+        notifyListeners();
+      }
+    });
+  }
 
   Timer radioTimer = Timer(Duration(), () {});
 
@@ -92,6 +107,7 @@ class RPlayer with ChangeNotifier {
       required int stationId}) {
     _radioPlayer.stop();
     isNewStationLoading = true;
+    currentMetadata = ''; // Reset metadata
     _radioPlayer
         .setChannel(title: title, imagePath: imageUrl, url: url)
         .then((value) => _radioPlayer.stop().then((value) => startRadio()));
