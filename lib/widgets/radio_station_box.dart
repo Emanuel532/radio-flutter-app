@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:radio_app/providers/radio_stations_data.dart';
 import '../providers/radio_player.dart';
 import 'heart_widget.dart';
@@ -53,7 +54,7 @@ class RadioStationBox extends StatelessWidget {
           },
           child: ListTile(
             contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-            leading: ClipRRect(
+          leading: ClipRRect(
             borderRadius: BorderRadius.circular(28),
             child: imageUrl.isEmpty
                 ? Container(
@@ -62,18 +63,32 @@ class RadioStationBox extends StatelessWidget {
                     color: Theme.of(context).colorScheme.primaryContainer,
                     child: Icon(Icons.radio, color: Theme.of(context).colorScheme.primary),
                   )
-                : Image.network(
-                    imageUrl,
-                    width: 56,
-                    height: 56,
-                    fit: BoxFit.cover,
-                    errorBuilder: (context, error, stackTrace) => Container(
-                      width: 56,
-                      height: 56,
-                      color: Theme.of(context).colorScheme.primaryContainer,
-                      child: Icon(Icons.radio, color: Theme.of(context).colorScheme.primary),
-                    ),
-                  ),
+                : imageUrl.toLowerCase().endsWith('.svg')
+                    ? SvgPicture.network(
+                        imageUrl,
+                        width: 56,
+                        height: 56,
+                        fit: BoxFit.contain,
+                        placeholderBuilder: (context) => Container(
+                          width: 56,
+                          height: 56,
+                          color: Theme.of(context).colorScheme.primaryContainer,
+                          child: Icon(Icons.radio, color: Theme.of(context).colorScheme.primary),
+                        ),
+                      )
+                    : Image.network(
+                        imageUrl,
+                        headers: const {'User-Agent': 'RadioApp/1.0'},
+                        width: 56,
+                        height: 56,
+                        fit: BoxFit.contain,
+                        errorBuilder: (context, error, stackTrace) => Container(
+                          width: 56,
+                          height: 56,
+                          color: Theme.of(context).colorScheme.primaryContainer,
+                          child: Icon(Icons.radio, color: Theme.of(context).colorScheme.primary),
+                        ),
+                      ),
           ),
             title: Text(
               title,

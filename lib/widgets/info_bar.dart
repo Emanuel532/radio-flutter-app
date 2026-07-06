@@ -4,6 +4,7 @@ import 'package:radio_app/models/radio_station.dart';
 import 'package:radio_app/providers/radio_player.dart';
 import 'package:radio_app/providers/radio_stations_data.dart';
 import 'package:radio_player/radio_player.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
 import 'dart:async';
 import 'package:perfect_volume_control/perfect_volume_control.dart';
@@ -75,18 +76,32 @@ class _NowPlayingSheetContentState extends State<NowPlayingSheetContent> {
                     color: Theme.of(context).colorScheme.primaryContainer,
                     child: Icon(Icons.radio, size: 120, color: Theme.of(context).colorScheme.primary),
                   )
-                : Image.network(
-                    widget.radioPlayer.nowPlayingRadioImage,
-                    height: 280,
-                    width: 280,
-                    fit: BoxFit.cover,
-                    errorBuilder: (context, error, stackTrace) => Container(
-                      height: 280,
-                      width: 280,
-                      color: Theme.of(context).colorScheme.primaryContainer,
-                      child: Icon(Icons.radio, size: 120, color: Theme.of(context).colorScheme.primary),
-                    ),
-                  ),
+                : widget.radioPlayer.nowPlayingRadioImage.toLowerCase().endsWith('.svg')
+                    ? SvgPicture.network(
+                        widget.radioPlayer.nowPlayingRadioImage,
+                        height: 280,
+                        width: 280,
+                        fit: BoxFit.contain,
+                        placeholderBuilder: (context) => Container(
+                          height: 280,
+                          width: 280,
+                          color: Theme.of(context).colorScheme.primaryContainer,
+                          child: Icon(Icons.radio, size: 120, color: Theme.of(context).colorScheme.primary),
+                        ),
+                      )
+                    : Image.network(
+                        widget.radioPlayer.nowPlayingRadioImage,
+                        headers: const {'User-Agent': 'RadioApp/1.0'},
+                        height: 280,
+                        width: 280,
+                        fit: BoxFit.contain,
+                        errorBuilder: (context, error, stackTrace) => Container(
+                          height: 280,
+                          width: 280,
+                          color: Theme.of(context).colorScheme.primaryContainer,
+                          child: Icon(Icons.radio, size: 120, color: Theme.of(context).colorScheme.primary),
+                        ),
+                      ),
           ),
           const SizedBox(height: 30),
           Padding(
@@ -226,18 +241,32 @@ class InfoBar extends StatelessWidget {
                     child: Row(children: [
                       ClipRRect(
                         borderRadius: BorderRadius.circular(12),
-                        child: Image.network(
-                          radioPlayer.nowPlayingRadioImage,
-                          height: 60,
-                          width: 60,
-                          fit: BoxFit.cover,
-                          errorBuilder: (context, error, stackTrace) => Container(
-                            height: 60,
-                            width: 60,
-                            color: Theme.of(context).colorScheme.primaryContainer,
-                            child: Icon(Icons.radio, size: 30, color: Theme.of(context).colorScheme.onPrimaryContainer),
-                          ),
-                        ),
+                        child: radioPlayer.nowPlayingRadioImage.toLowerCase().endsWith('.svg')
+                            ? SvgPicture.network(
+                                radioPlayer.nowPlayingRadioImage,
+                                height: 60,
+                                width: 60,
+                                fit: BoxFit.contain,
+                                placeholderBuilder: (context) => Container(
+                                  height: 60,
+                                  width: 60,
+                                  color: Theme.of(context).colorScheme.primaryContainer,
+                                  child: Icon(Icons.radio, size: 30, color: Theme.of(context).colorScheme.onPrimaryContainer),
+                                ),
+                              )
+                            : Image.network(
+                                radioPlayer.nowPlayingRadioImage,
+                                headers: const {'User-Agent': 'RadioApp/1.0'},
+                                height: 60,
+                                width: 60,
+                                fit: BoxFit.contain,
+                                errorBuilder: (context, error, stackTrace) => Container(
+                                  height: 60,
+                                  width: 60,
+                                  color: Theme.of(context).colorScheme.primaryContainer,
+                                  child: Icon(Icons.radio, size: 30, color: Theme.of(context).colorScheme.onPrimaryContainer),
+                                ),
+                              ),
                       ),
                       const SizedBox(width: 16),
                       Expanded(

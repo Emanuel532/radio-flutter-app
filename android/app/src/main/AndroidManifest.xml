@@ -1,7 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.example.radio_app">
    <application
-        android:label="radio_app"
+        android:label="Radio Romania"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

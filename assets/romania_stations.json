@@ -2,7 +2,7 @@
   {
     "title": "West City Radio",
     "url": "http://live.westcityradio.ro:8000/mp3",
-    "imageUrl": "http://www.westcityradio.ro/favicon.ico",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Sigl%C4%83_West_City_Radio_Timi%C8%99oara_88%2C8_FM_actual%C4%83.png",
     "isFavorite": false
   },
   {
@@ -14,7 +14,7 @@
   {
     "title": "Dance FM 89.5 Bucharest",
     "url": "http://edge126.rdsnet.ro:84/profm/dancefm.mp3",
-    "imageUrl": "http://www.profm.ro/static/theme-repo/apple-touch-icon.png?cache=rel-20220913-06-3",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/ro/f/fc/DanceFMNewLogo.jpg",
     "isFavorite": false
   },
   {
@@ -26,19 +26,19 @@
   {
     "title": "Europa FM",
     "url": "http://astreaming.europafm.ro:8000/europafm_aacp48k",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Logo_Europa_FM_2021.png",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Logo_Europa_FM_2018.png",
     "isFavorite": false
   },
   {
     "title": "DIGI FM",
     "url": "http://edge76.rdsnet.ro:84/digifm/digifm.mp3",
-    "imageUrl": "http://www.digi-fm.ro/static/theme-repo/apple-touch-icon.png?v=2.0&cache=rls-2021111100-v9",
+    "imageUrl": "https://www.digifm.ro/static/theme-repo/apple-touch-icon.png",
     "isFavorite": false
   },
   {
     "title": "Kiss Fm Ro",
     "url": "https://www.kissfm.ro/listen.pls",
-    "imageUrl": "",
+    "imageUrl": "https://www.kissfm.ro/apple-touch-icon.png",
     "isFavorite": false
   },
   {
@@ -56,7 +56,7 @@
   {
     "title": "Pro FM",
     "url": "http://edge126.rdsnet.ro:84/profm/profm.mp3",
-    "imageUrl": "http://www.profm.ro/static/theme-repo/apple-touch-icon.png?v=2.0&cache=rel-20240507-11-22",
+    "imageUrl": "https://www.profm.ro/static/theme-repo/apple-touch-icon.png",
     "isFavorite": false
   },
   {
@@ -296,7 +296,7 @@
   {
     "title": "Dance FM",
     "url": "https://edge126.rcs-rds.ro/profm/dancefm.mp3",
-    "imageUrl": "https://www.dancefm.ro/static/theme-repo/apple-touch-icon.png?cache=rel-20221003-07-3",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/ro/f/fc/DanceFMNewLogo.jpg",
     "isFavorite": false
   },
   {
@@ -326,7 +326,7 @@
   {
     "title": "Radio România Actualități",
     "url": "https://stream4.srr.ro:8443/romania-actualitati",
-    "imageUrl": "",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Logo_Radio_Rom%C3%A2nia_Actualit%C4%83%C8%9Bi_%282008%29.svg",
     "isFavorite": false
   },
   {
@@ -416,7 +416,7 @@
   {
     "title": "Magic FM Romania",
     "url": "https://live.magicfm.ro/magicfm.aacp",
-    "imageUrl": "",
+    "imageUrl": "https://www.magicfm.ro/apple-touch-icon.png",
     "isFavorite": false
   },
   {
@@ -476,7 +476,7 @@
   {
     "title": "Magic Fm",
     "url": "https://live.magicfm.ro/magicfm.aacp",
-    "imageUrl": "",
+    "imageUrl": "https://www.magicfm.ro/apple-touch-icon.png",
     "isFavorite": false
   },
   {
